@@ -1,0 +1,6 @@
+# exe ファイルは要らない
+*.exe
+
+#Mac file
+.DS_Store
+
